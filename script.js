@@ -67,7 +67,7 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
 
 document.getElementById('resume-btn')?.addEventListener('click', () => {
   const content = `ALIREZA NORI
-Developer
+Web Developer
 
 CONTACT
 Email     alinoriorg7@gmail.com
@@ -75,8 +75,15 @@ Phone     +98 936 450 6575
 Telegram  @org0420
 
 ABOUT
-Developer crafting clean, fast, modern web experiences.
-Care about details, performance, and clean code.
+Developer crafting modern web experiences with care,
+speed, and clean code. From clean landing pages to
+full web apps — I turn ideas into fast, beautiful,
+modern interfaces.
+
+SERVICES
+- Frontend Development (React, Next.js, TypeScript)
+- Web Design (Modern, minimal, responsive)
+- Performance & SEO (Core Web Vitals optimization)
 
 STACK
 HTML, CSS, JavaScript, TypeScript, React, Next.js,

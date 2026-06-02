@@ -6,177 +6,247 @@
   <title data-en="Alireza Nori — Developer" data-fa="علیرضا نوری — توسعه‌دهنده">Alireza Nori — Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="nav-wrap">
     <nav class="nav">
-      <a href="#" class="logo">AN<span class="logo-dot">.</span></a>
+      <a href="#" class="logo">Alireza<span class="logo-dot">.</span></a>
       <ul class="nav-links">
-        <li><a href="#about" data-en="About" data-fa="درباره">About</a></li>
-        <li><a href="#stack" data-en="Stack" data-fa="مهارت‌ها">Stack</a></li>
-        <li><a href="#projects" data-en="Projects" data-fa="پروژه‌ها">Projects</a></li>
+        <li><a href="#home" data-en="Home" data-fa="خانه">Home</a></li>
+        <li><a href="#services" data-en="Services" data-fa="خدمات">Services</a></li>
+        <li><a href="#portfolio" data-en="Portfolio" data-fa="پروژه‌ها">Portfolio</a></li>
         <li><a href="#contact" data-en="Contact" data-fa="تماس">Contact</a></li>
       </ul>
-      <button id="lang-toggle" class="lang-toggle">
-        <span data-en="فا" data-fa="EN">فا</span>
-      </button>
+      <div class="nav-right">
+        <button id="lang-toggle" class="lang-toggle">
+          <span data-en="فا" data-fa="EN">فا</span>
+        </button>
+        <a href="#contact" class="btn-gradient" data-en="Get in Touch" data-fa="بزن بریم">Get in Touch</a>
+      </div>
     </nav>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="hero-grid">
-        <div class="hero-text reveal">
-          <span class="status">
-            <span class="status-dot"></span>
-            <span data-en="Available for work" data-fa="آماده همکاری">Available for work</span>
-          </span>
-          <h1 data-en="Alireza Nori" data-fa="علیرضا نوری">Alireza Nori</h1>
-          <p class="hero-sub" data-en="Developer crafting clean, fast, modern web experiences."
-             data-fa="توسعه‌دهنده — می‌سازم تجربه‌های وب تمیز، سریع و مدرن.">
-            Developer crafting clean, fast, modern web experiences.
+    <section id="home" class="hero">
+      <div class="hero-inner reveal">
+        <span class="eyebrow eyebrow-violet" data-en="FRONTEND · DESIGN · DEVELOPMENT"
+              data-fa="فرانت‌اند · دیزاین · توسعه">FRONTEND · DESIGN · DEVELOPMENT</span>
+        <h1 class="hero-h1">
+          <span data-en="I Build Modern Web" data-fa="می‌سازم تجربه‌های وب">I Build Modern Web</span>
+          <span class="gradient-text" data-en="That Feel Right" data-fa="مدرن و دلنشین">That Feel Right</span>
+        </h1>
+        <p class="hero-sub" data-en="From clean landing pages to full web apps — I turn your ideas into fast, beautiful, modern interfaces."
+           data-fa="از لندینگ پیج‌های تمیز تا اپلیکیشن‌های وب کامل — ایده‌هات رو تبدیل می‌کنم به رابط‌هایی سریع، زیبا و مدرن.">
+          From clean landing pages to full web apps — I turn your ideas into fast, beautiful, modern interfaces.
+        </p>
+        <div class="hero-cta">
+          <a href="#portfolio" class="btn btn-gradient" data-en="View My Work" data-fa="دیدن پروژه‌ها">View My Work</a>
+          <a href="#contact" class="btn btn-outline" data-en="Let's Talk" data-fa="بزن بریم">Let's Talk</a>
+        </div>
+
+        <div class="hero-mockup">
+          <div class="window-bar">
+            <span class="dot dot-r"></span>
+            <span class="dot dot-y"></span>
+            <span class="dot dot-g"></span>
+            <span class="window-title">portfolio.tsx</span>
+          </div>
+          <div class="window-body">
+            <pre><code><span class="cm">// crafted with care · designed with intent</span>
+
+<span class="kw">const</span> <span class="vr">developer</span> = {
+  <span class="pr">name</span>: <span class="st">'Alireza Nori'</span>,
+  <span class="pr">role</span>: <span class="st">'Web Developer'</span>,
+  <span class="pr">stack</span>: [<span class="st">'React'</span>, <span class="st">'Next'</span>, <span class="st">'Node'</span>],
+  <span class="pr">loves</span>: <span class="st">'clean &amp; fast UI'</span>,
+  <span class="pr">available</span>: <span class="bl">true</span>,
+};
+
+<span class="fn">console</span>.<span class="mt">log</span>(<span class="st">`Hi, I'm ${developer.name}.`</span>);<span class="caret">▌</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services reveal">
+      <div class="section-head">
+        <span class="eyebrow eyebrow-cyan" data-en="WHAT I DO" data-fa="چه کار می‌کنم">WHAT I DO</span>
+        <h2 data-en="Services That Scale Your Business" data-fa="خدماتی که کسب‌وکارت رو رشد می‌ده">Services That Scale Your Business</h2>
+      </div>
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-icon" data-en="◐" data-fa="◐">◐</div>
+          <h3 data-en="Frontend Development" data-fa="توسعه فرانت‌اند">Frontend Development</h3>
+          <p data-en="Pixel-perfect, responsive interfaces built with React, Next.js, and modern CSS."
+             data-fa="رابط‌های دقیق و ریسپانسیو با React و Next.js و CSS مدرن.">
+            Pixel-perfect, responsive interfaces built with React, Next.js, and modern CSS.
           </p>
-          <div class="hero-cta">
-            <a href="#projects" class="btn btn-primary" data-en="View Projects" data-fa="دیدن پروژه‌ها">View Projects</a>
-            <a href="#contact" class="btn btn-ghost" data-en="Get in Touch" data-fa="تماس">Get in Touch</a>
-          </div>
-          <div class="meta">
-            <span id="clock-date">—</span>
-            <span class="meta-dot">·</span>
-            <span id="clock-time">—</span>
-          </div>
-        </div>
-
-        <div class="hero-visual reveal" aria-hidden="true">
-          <div class="code-window">
-            <div class="code-titlebar">
-              <span class="dot dot-red"></span>
-              <span class="dot dot-yellow"></span>
-              <span class="dot dot-green"></span>
-              <span class="code-filename">portfolio.tsx</span>
-            </div>
-            <div class="code-body">
-              <pre class="code-pre"><code><span class="ln">1</span>  <span class="tk-c">// developer · designer · maker</span>
-<span class="ln">2</span>
-<span class="ln">3</span>  <span class="tk-k">const</span> <span class="tk-v">developer</span> = {
-<span class="ln">4</span>    <span class="tk-p">name</span>: <span class="tk-s">'Alireza Nori'</span>,
-<span class="ln">5</span>    <span class="tk-p">role</span>: <span class="tk-s">'Web Developer'</span>,
-<span class="ln">6</span>    <span class="tk-p">stack</span>: [<span class="tk-s">'React'</span>, <span class="tk-s">'Next'</span>, <span class="tk-s">'Node'</span>],
-<span class="ln">7</span>    <span class="tk-p">loves</span>: <span class="tk-s">'clean &amp; fast UI'</span>,
-<span class="ln">8</span>    <span class="tk-p">available</span>: <span class="tk-b">true</span>,
-<span class="ln">9</span>  };
-<span class="ln">10</span>
-<span class="ln">11</span>  <span class="tk-f">console</span>.<span class="tk-fn">log</span>(<span class="tk-s">`Hi, I'm ${developer.name}.`</span>);<span class="caret">▌</span></code></pre>
-            </div>
-          </div>
-        </div>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">◇</div>
+          <h3 data-en="Web Design" data-fa="طراحی وب">Web Design</h3>
+          <p data-en="Modern, minimal designs that focus on clarity, hierarchy, and user experience."
+             data-fa="دیزاین‌های مدرن و مینیمال با تمرکز روی وضوح، سلسله‌مراتب و تجربه کاربر.">
+            Modern, minimal designs that focus on clarity, hierarchy, and user experience.
+          </p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">▲</div>
+          <h3 data-en="Performance &amp; SEO" data-fa="پرفورمنس و سئو">Performance &amp; SEO</h3>
+          <p data-en="Fast-loading sites optimized for Core Web Vitals and search engines from day one."
+             data-fa="سایت‌های سریع، بهینه برای Core Web Vitals و موتورهای جستجو از روز اول.">
+            Fast-loading sites optimized for Core Web Vitals and search engines from day one.
+          </p>
+        </article>
       </div>
     </section>
 
-    <section id="about" class="section reveal">
+    <section id="portfolio" class="portfolio reveal">
       <div class="section-head">
-        <span class="eyebrow" data-en="About" data-fa="درباره">About</span>
-        <h2 data-en="A bit about me" data-fa="یک کم درباره من">A bit about me</h2>
+        <span class="eyebrow eyebrow-violet" data-en="MY WORK" data-fa="پروژه‌ها">MY WORK</span>
+        <h2 data-en="Featured Projects" data-fa="پروژه‌های منتخب">Featured Projects</h2>
+        <p class="section-sub" data-en="A selection of projects I'm proud of." data-fa="چند پروژه که بهشون افتخار می‌کنم.">
+          A selection of projects I'm proud of.
+        </p>
       </div>
-      <p class="lead" data-en="I build websites that feel right — fast to load, easy to use, and beautiful on every screen. I care about details, performance, and clean code."
-         data-fa="سایت‌هایی می‌سازم که حس درستی بهت بدن — سریع باز می‌شن، استفاده‌شون آسونه، و روی هر صفحه‌ای زیبا دیده می‌شن. به جزئیات، سرعت، و کد تمیز اهمیت می‌دم.">
-        I build websites that feel right — fast to load, easy to use, and beautiful on every screen. I care about details, performance, and clean code.
-      </p>
-    </section>
-
-    <section id="stack" class="section reveal">
-      <div class="section-head">
-        <span class="eyebrow" data-en="Stack" data-fa="مهارت‌ها">Stack</span>
-        <h2 data-en="Tools I use" data-fa="ابزارهایی که استفاده می‌کنم">Tools I use</h2>
-      </div>
-      <div class="stack-grid">
-        <div class="chip">HTML</div>
-        <div class="chip">CSS</div>
-        <div class="chip">JavaScript</div>
-        <div class="chip">TypeScript</div>
-        <div class="chip">React</div>
-        <div class="chip">Next.js</div>
-        <div class="chip">Node.js</div>
-        <div class="chip">Python</div>
-        <div class="chip">Tailwind</div>
-        <div class="chip">Git</div>
-        <div class="chip">Figma</div>
-        <div class="chip">Vercel</div>
-      </div>
-    </section>
-
-    <section id="projects" class="section reveal">
-      <div class="section-head">
-        <span class="eyebrow" data-en="Projects" data-fa="پروژه‌ها">Projects</span>
-        <h2 data-en="Selected work" data-fa="نمونه کارها">Selected work</h2>
-      </div>
-      <div class="projects-grid">
+      <div class="portfolio-grid">
         <a href="#" class="project">
-          <div class="project-thumb"></div>
+          <div class="project-thumb thumb-1"></div>
           <div class="project-body">
+            <span class="project-tag">React · Next.js</span>
             <h3 data-en="Project One" data-fa="پروژه اول">Project One</h3>
-            <p data-en="Short description of what this project does." data-fa="توضیح کوتاهی از کاری که این پروژه انجام می‌دهد.">Short description of what this project does.</p>
-            <span class="project-link" data-en="View →" data-fa="مشاهده ←">View →</span>
+            <p data-en="Short description of the project and what makes it stand out."
+               data-fa="توضیح کوتاهی از پروژه و این که چی منحصربه‌فردش می‌کنه.">
+              Short description of the project and what makes it stand out.
+            </p>
           </div>
         </a>
         <a href="#" class="project">
-          <div class="project-thumb"></div>
+          <div class="project-thumb thumb-2"></div>
           <div class="project-body">
+            <span class="project-tag">Tailwind · TypeScript</span>
             <h3 data-en="Project Two" data-fa="پروژه دوم">Project Two</h3>
-            <p data-en="Short description of what this project does." data-fa="توضیح کوتاهی از کاری که این پروژه انجام می‌دهد.">Short description of what this project does.</p>
-            <span class="project-link" data-en="View →" data-fa="مشاهده ←">View →</span>
+            <p data-en="Short description of the project and what makes it stand out."
+               data-fa="توضیح کوتاهی از پروژه و این که چی منحصربه‌فردش می‌کنه.">
+              Short description of the project and what makes it stand out.
+            </p>
           </div>
         </a>
         <a href="#" class="project">
-          <div class="project-thumb"></div>
+          <div class="project-thumb thumb-3"></div>
           <div class="project-body">
+            <span class="project-tag">Node · API</span>
             <h3 data-en="Project Three" data-fa="پروژه سوم">Project Three</h3>
-            <p data-en="Short description of what this project does." data-fa="توضیح کوتاهی از کاری که این پروژه انجام می‌دهد.">Short description of what this project does.</p>
-            <span class="project-link" data-en="View →" data-fa="مشاهده ←">View →</span>
+            <p data-en="Short description of the project and what makes it stand out."
+               data-fa="توضیح کوتاهی از پروژه و این که چی منحصربه‌فردش می‌کنه.">
+              Short description of the project and what makes it stand out.
+            </p>
+          </div>
+        </a>
+        <a href="#" class="project">
+          <div class="project-thumb thumb-4"></div>
+          <div class="project-body">
+            <span class="project-tag">Vanilla JS · CSS</span>
+            <h3 data-en="Project Four" data-fa="پروژه چهارم">Project Four</h3>
+            <p data-en="Short description of the project and what makes it stand out."
+               data-fa="توضیح کوتاهی از پروژه و این که چی منحصربه‌فردش می‌کنه.">
+              Short description of the project and what makes it stand out.
+            </p>
           </div>
         </a>
       </div>
     </section>
 
-    <section id="contact" class="section reveal">
-      <div class="section-head">
-        <span class="eyebrow" data-en="Contact" data-fa="تماس">Contact</span>
-        <h2 data-en="Let's talk" data-fa="بزن بریم">Let's talk</h2>
+    <section class="stats reveal">
+      <div class="stat">
+        <div class="stat-num gradient-text">20+</div>
+        <div class="stat-lbl" data-en="Projects Built" data-fa="پروژه ساخته‌شده">Projects Built</div>
       </div>
-      <p class="lead" data-en="Got an idea, a project, or just want to say hi? My inbox is open."
-         data-fa="ایده‌ای داری، پروژه‌ای، یا فقط می‌خوای سلام بدی؟ صندوق پیامم بازه.">
-        Got an idea, a project, or just want to say hi? My inbox is open.
+      <div class="stat">
+        <div class="stat-num gradient-text">100%</div>
+        <div class="stat-lbl" data-en="Care &amp; Detail" data-fa="دقت و توجه">Care &amp; Detail</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num gradient-text">12+</div>
+        <div class="stat-lbl" data-en="Happy Clients" data-fa="مشتری راضی">Happy Clients</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num gradient-text">3+</div>
+        <div class="stat-lbl" data-en="Years Coding" data-fa="سال تجربه">Years Coding</div>
+      </div>
+    </section>
+
+    <section id="contact" class="cta reveal">
+      <h2 class="cta-title">
+        <span data-en="Ready to Build Something" data-fa="آماده ساختن یه چیز">Ready to Build Something</span>
+        <span class="gradient-text" data-en="Extraordinary?" data-fa="فوق‌العاده؟">Extraordinary?</span>
+      </h2>
+      <p class="cta-sub" data-en="Let's discuss your project and bring your ideas to life."
+         data-fa="بیا درباره پروژه‌ت حرف بزنیم و ایده‌هات رو زنده کنیم.">
+        Let's discuss your project and bring your ideas to life.
       </p>
 
-      <div class="contact-grid">
-        <a href="mailto:alinoriorg7@gmail.com" class="contact">
-          <span class="contact-label" data-en="Email" data-fa="ایمیل">Email</span>
-          <span class="contact-value">alinoriorg7@gmail.com</span>
+      <div class="contact-cards">
+        <a href="mailto:alinoriorg7@gmail.com" class="contact-card">
+          <span class="cc-lbl" data-en="Email" data-fa="ایمیل">Email</span>
+          <span class="cc-val">alinoriorg7@gmail.com</span>
         </a>
-        <a href="tel:+989364506575" class="contact">
-          <span class="contact-label" data-en="Phone" data-fa="تلفن">Phone</span>
-          <span class="contact-value" dir="ltr">+98 936 450 6575</span>
+        <a href="tel:+989364506575" class="contact-card">
+          <span class="cc-lbl" data-en="Phone" data-fa="تلفن">Phone</span>
+          <span class="cc-val" dir="ltr">+98 936 450 6575</span>
         </a>
-        <a href="https://t.me/org0420" target="_blank" rel="noopener" class="contact">
-          <span class="contact-label" data-en="Telegram" data-fa="تلگرام">Telegram</span>
-          <span class="contact-value" dir="ltr">@org0420</span>
+        <a href="https://t.me/org0420" target="_blank" rel="noopener" class="contact-card">
+          <span class="cc-lbl" data-en="Telegram" data-fa="تلگرام">Telegram</span>
+          <span class="cc-val" dir="ltr">@org0420</span>
         </a>
       </div>
 
-      <div class="contact-cta">
-        <button id="resume-btn" class="btn btn-primary" data-en="Download Resume" data-fa="دانلود رزومه">Download Resume</button>
+      <div class="cta-buttons">
+        <a href="mailto:alinoriorg7@gmail.com" class="btn btn-gradient" data-en="Start a Project" data-fa="شروع پروژه">Start a Project</a>
+        <button id="resume-btn" class="btn btn-outline" data-en="Download Resume" data-fa="دانلود رزومه">Download Resume</button>
       </div>
     </section>
   </main>
 
   <footer>
-    <p>
-      <span data-en="© 2026 Alireza Nori" data-fa="© ۱۴۰۵ علیرضا نوری">© 2026 Alireza Nori</span>
-      <span class="meta-dot">·</span>
-      <span data-en="Built with care" data-fa="ساخته‌شده با دقت">Built with care</span>
-    </p>
+    <div class="footer-top">
+      <div class="footer-col footer-brand">
+        <a href="#" class="logo">Alireza<span class="logo-dot">.</span></a>
+        <p data-en="Developer crafting modern web experiences with care, speed, and clean code."
+           data-fa="توسعه‌دهنده‌ای که تجربه‌های وب مدرن می‌سازه با دقت، سرعت و کد تمیز.">
+          Developer crafting modern web experiences with care, speed, and clean code.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4 data-en="Services" data-fa="خدمات">Services</h4>
+        <a href="#services" data-en="Frontend" data-fa="فرانت‌اند">Frontend</a>
+        <a href="#services" data-en="Web Design" data-fa="طراحی وب">Web Design</a>
+        <a href="#services" data-en="SEO" data-fa="سئو">SEO</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-en="Links" data-fa="لینک‌ها">Links</h4>
+        <a href="#home" data-en="Home" data-fa="خانه">Home</a>
+        <a href="#portfolio" data-en="Portfolio" data-fa="پروژه‌ها">Portfolio</a>
+        <a href="#contact" data-en="Contact" data-fa="تماس">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-en="Contact" data-fa="تماس">Contact</h4>
+        <a href="mailto:alinoriorg7@gmail.com">alinoriorg7@gmail.com</a>
+        <a href="tel:+989364506575" dir="ltr">+98 936 450 6575</a>
+        <a href="https://t.me/org0420" target="_blank" rel="noopener" dir="ltr">@org0420</a>
+      </div>
+    </div>
+    <div class="footer-divider"></div>
+    <div class="footer-bottom">
+      <span data-en="© 2026 Alireza Nori. All rights reserved." data-fa="© ۱۴۰۵ علیرضا نوری. کلیه حقوق محفوظ است.">© 2026 Alireza Nori. All rights reserved.</span>
+      <span class="meta-time">
+        <span id="clock-date">—</span>
+        <span class="meta-dot">·</span>
+        <span id="clock-time">—</span>
+      </span>
+    </div>
   </footer>
 
   <script src="script.js"></script>
