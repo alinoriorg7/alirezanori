@@ -27,25 +27,50 @@
 
   <main>
     <section class="hero">
-      <div class="hero-inner reveal">
-        <div class="avatar">AN</div>
-        <span class="status">
-          <span class="status-dot"></span>
-          <span data-en="Available for work" data-fa="آماده همکاری">Available for work</span>
-        </span>
-        <h1 data-en="Alireza Nori" data-fa="علیرضا نوری">Alireza Nori</h1>
-        <p class="hero-sub" data-en="Developer crafting clean, fast, modern web experiences."
-           data-fa="توسعه‌دهنده — می‌سازم تجربه‌های وب تمیز، سریع و مدرن.">
-          Developer crafting clean, fast, modern web experiences.
-        </p>
-        <div class="hero-cta">
-          <a href="#projects" class="btn btn-primary" data-en="View Projects" data-fa="دیدن پروژه‌ها">View Projects</a>
-          <a href="#contact" class="btn btn-ghost" data-en="Get in Touch" data-fa="تماس">Get in Touch</a>
+      <div class="hero-grid">
+        <div class="hero-text reveal">
+          <span class="status">
+            <span class="status-dot"></span>
+            <span data-en="Available for work" data-fa="آماده همکاری">Available for work</span>
+          </span>
+          <h1 data-en="Alireza Nori" data-fa="علیرضا نوری">Alireza Nori</h1>
+          <p class="hero-sub" data-en="Developer crafting clean, fast, modern web experiences."
+             data-fa="توسعه‌دهنده — می‌سازم تجربه‌های وب تمیز، سریع و مدرن.">
+            Developer crafting clean, fast, modern web experiences.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" data-en="View Projects" data-fa="دیدن پروژه‌ها">View Projects</a>
+            <a href="#contact" class="btn btn-ghost" data-en="Get in Touch" data-fa="تماس">Get in Touch</a>
+          </div>
+          <div class="meta">
+            <span id="clock-date">—</span>
+            <span class="meta-dot">·</span>
+            <span id="clock-time">—</span>
+          </div>
         </div>
-        <div class="meta">
-          <span id="clock-date">—</span>
-          <span class="meta-dot">·</span>
-          <span id="clock-time">—</span>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="code-window">
+            <div class="code-titlebar">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+              <span class="code-filename">portfolio.tsx</span>
+            </div>
+            <div class="code-body">
+              <pre class="code-pre"><code><span class="ln">1</span>  <span class="tk-c">// developer · designer · maker</span>
+<span class="ln">2</span>
+<span class="ln">3</span>  <span class="tk-k">const</span> <span class="tk-v">developer</span> = {
+<span class="ln">4</span>    <span class="tk-p">name</span>: <span class="tk-s">'Alireza Nori'</span>,
+<span class="ln">5</span>    <span class="tk-p">role</span>: <span class="tk-s">'Web Developer'</span>,
+<span class="ln">6</span>    <span class="tk-p">stack</span>: [<span class="tk-s">'React'</span>, <span class="tk-s">'Next'</span>, <span class="tk-s">'Node'</span>],
+<span class="ln">7</span>    <span class="tk-p">loves</span>: <span class="tk-s">'clean &amp; fast UI'</span>,
+<span class="ln">8</span>    <span class="tk-p">available</span>: <span class="tk-b">true</span>,
+<span class="ln">9</span>  };
+<span class="ln">10</span>
+<span class="ln">11</span>  <span class="tk-f">console</span>.<span class="tk-fn">log</span>(<span class="tk-s">`Hi, I'm ${developer.name}.`</span>);<span class="caret">▌</span></code></pre>
+            </div>
+          </div>
         </div>
       </div>
     </section>
